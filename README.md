@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0066-plus-one) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1635-number-of-good-pairs](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/1635-number-of-good-pairs) |
 ## Array
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0066-plus-one](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0066-plus-one) |
 | [0861-flipping-an-image](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/0861-flipping-an-image) |
 | [1572-matrix-diagonal-sum](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/1572-matrix-diagonal-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Surya-Pratap-Shekhawat/Surya-Pratap-Shekhawat-LeetCodeQuestions/tree/master/1603-running-sum-of-1d-array) |
